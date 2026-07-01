@@ -1,0 +1,47 @@
+# ── Chunk 01: JWT Auth ────────────────────────────────────────
+flask
+flask-jwt-extended
+flask-limiter
+python-dotenv
+
+# ── Chunk 02: LLM API ─────────────────────────────────────────
+anthropic
+openai
+
+# ── Chunk 03: RAG Pipeline ────────────────────────────────────
+chromadb
+sentence-transformers
+
+# ── Chunk 04: Generative AI ───────────────────────────────────
+# (uses anthropic from chunk 02)
+
+# ── Chunk 05: Automation ──────────────────────────────────────
+requests
+schedule
+
+# ── Chunk 06: Evaluation ──────────────────────────────────────
+scikit-learn
+numpy
+pandas
+
+# ── Chunk 07: LangChain + LlamaIndex ─────────────────────────
+langchain
+langchain-anthropic
+langchain-core
+llama-index
+llama-index-llms-anthropic
+
+# ── Chunk 08: RESTful API ─────────────────────────────────────
+# (uses flask from chunk 01)
+
+# ── Chunk 09: NLP + Transformers ─────────────────────────────
+transformers
+torch
+nltk
+sentence-transformers
+
+# ── Chunk 10: Docker ─────────────────────────────────────────
+gunicorn
+
+# ── Chunk 11: Node.js ────────────────────────────────────────
+# (see package.json)
